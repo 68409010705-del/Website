@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รวม 15 ตัวอย่างคำสั่ง HTML พื้นฐาน</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f0f2f5; }
+        header { text-align: center; padding: 20px; background: #2c3e50; color: white; border-radius: 10px; margin-bottom: 20px; }
+        .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #2980b9; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+        code { background: #272822; color: #f8f8f2; padding: 2px 5px; border-radius: 4px; font-family: 'Courier New', Courier, monospace; }
+        pre { background: #272822; color: #f8f8f2; padding: 15px; border-radius: 5px; overflow-x: auto; font-size: 14px; }
+        .result-label { font-weight: bold; color: #e67e22; margin-top: 10px; display: block; }
+        .result-box { border: 1px dashed #bdc3c7; padding: 15px; margin-top: 5px; border-radius: 5px; background: #fafafa; }
+        table, th, td { border: 1px solid #ddd; border-collapse: collapse; padding: 8px; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML Interactive Tutorial</h1>
+    <p>รวม 15 คำสั่งพื้นฐานที่ควรรู้สำหรับการสร้างเว็บไซต์</p>
+</header>
+
+<div class="card">
+    <h2>1. Heading (คำสั่งหัวข้อ)</h2>
+    <pre>&lt;h1&gt;หัวข้อใหญ่ที่สุด&lt;/h1&gt;
+&lt;h3&gt;หัวข้อย่อย&lt;/h3&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <h1>หัวข้อใหญ่ที่สุด (H1)</h1>
+        <h3>หัวข้อย่อย (H3)</h3>
+    </div>
+</div>
+
+<div class="card">
+    <h2>2. Paragraph (คำสั่งย่อหน้า)</h2>
+    <pre>&lt;p&gt;นี่คือข้อความในหนึ่งย่อหน้า...&lt;/p&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <p>นี่คือข้อความในหนึ่งย่อหน้า ข้อความจะถูกจัดเว้นระยะห่างให้อัตโนมัติ</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2>3. Text Formatting (การจัดรูปแบบตัวอักษร)</h2>
+    <pre>&lt;b&gt;ตัวหนา&lt;/b&gt;, &lt;i&gt;ตัวเอียง&lt;/i&gt;, &lt;u&gt;ขีดเส้นใต้&lt;/u&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <b>ตัวหนา</b>, <i>ตัวเอียง</i>, <u>ขีดเส้นใต้</u>
+    </div>
+</div>
+
+<div class="card">
+    <h2>4. Hyperlink (การสร้างลิงก์)</h2>
+    <pre>&lt;a href="https://www.google.com" target="_blank"&gt;ไปที่ Google&lt;/a&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <a href="https://www.google.com" target="_blank">ลิงก์ไปที่ Google (เปิดแท็บใหม่)</a>
+    </div>
+</div>
+
+<div class="card">
+    <h2>5. Image (การแสดงรูปภาพ)</h2>
+    <pre>&lt;img src="http://www.htc.ac.th/managefiles/image/logo%20hatyai2.jpg" alt="ตัวอย่างรูป"&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <img src="http://www.htc.ac.th/managefiles/image/logo%20hatyai2.jpg" alt="ตัวอย่างรูป">
+    </div>
+</div>
+
+<div class="card">
+    <h2>6. Unordered List (รายการแบบจุด)</h2>
+    <pre>&lt;ul&gt;
+  &lt;li&gt;ส้ม&lt;/li&gt;
+  &lt;li&gt;แอปเปิ้ล&lt;/li&gt;
+&lt;/ul&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <ul>
+            <li>ส้ม</li>
+            <li>แอปเปิ้ล</li>
+        </ul>
+    </div>
+</div>
+
+<div class="card">
+    <h2>7. Ordered List (รายการแบบตัวเลข)</h2>
+    <pre>&lt;ol&gt;
+  &lt;li&gt;ตื่นนอน&lt;/li&gt;
+  &lt;li&gt;อาบน้ำ&lt;/li&gt;
+&lt;/ol&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <ol>
+            <li>ตื่นนอน</li>
+            <li>อาบน้ำ</li>
+        </ol>
+    </div>
+</div>
+
+<div class="card">
+    <h2>8. Table (ตาราง)</h2>
+    <pre>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;ชื่อ&lt;/th&gt;&lt;th&gt;คะแนน&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;สมชาย&lt;/td&gt;&lt;td&gt;90&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <table>
+            <tr><th>ชื่อ</th><th>คะแนน</th></tr>
+            <tr><td>สมชาย</td><td>90</td></tr>
+            <tr><td>สมหญิง</td><td>95</td></tr>
+        </table>
+    </div>
+</div>
+
+<div class="card">
+    <h2>9. Button (ปุ่ม)</h2>
+    <pre>&lt;button onclick="alert('ยินดีด้วย!')"&gt;คลิกที่นี่&lt;/button&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <button onclick="alert('ยินดีด้วย!')">คลิกที่นี่</button>
+    </div>
+</div>
+
+<div class="card">
+    <h2>10. Input Text (ช่องกรอกข้อความ)</h2>
+    <pre>&lt;input type="text" placeholder="พิมพ์ชื่อของคุณ..."&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <input type="text" placeholder="พิมพ์ชื่อของคุณ...">
+    </div>
+</div>
+
+<div class="card">
+    <h2>11. Checkbox (ตัวเลือกติ๊กถูก)</h2>
+    <pre>&lt;input type="checkbox" id="c1"&gt; &lt;label for="c1"&gt;ยอมรับเงื่อนไข&lt;/label&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <input type="checkbox" id="c1"> <label for="c1">ยอมรับเงื่อนไข</label>
+    </div>
+</div>
+
+<div class="card">
+    <h2>12. Selection (รายการเลือก)</h2>
+    <pre>&lt;select&gt;
+  &lt;option&gt;กรุงเทพฯ&lt;/option&gt;
+  &lt;option&gt;เชียงใหม่&lt;/option&gt;
+&lt;/select&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <select>
+            <option>กรุงเทพฯ</option>
+            <option>เชียงใหม่</option>
+            <option>ภูเก็ต</option>
+        </select>
+    </div>
+</div>
+
+<div class="card">
+    <h2>13. Textarea (ช่องกรอกข้อความยาวๆ)</h2>
+    <pre>&lt;textarea rows="3"&gt;เขียนคำอธิบาย...&lt;/textarea&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <textarea rows="3" style="width:100%">เขียนคำอธิบาย...</textarea>
+    </div>
+</div>
+
+<div class="card">
+    <h2>14. Horizontal Rule (เส้นคั่น)</h2>
+    <pre>ข้อความส่วนบน &lt;hr&gt; ข้อความส่วนล่าง</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        บน <hr> ล่าง
+    </div>
+</div>
+
+<div class="card">
+    <h2>15. Audio (เครื่องเล่นเสียง)</h2>
+    <pre>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;</pre>
+    <span class="result-label">ผลลัพธ์:</span>
+    <div class="result-box">
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            เบราว์เซอร์ของคุณไม่รองรับการเล่นเสียง
+        </audio>
+    </div>
+</div>
+
+<footer style="text-align: center; color: #7f8c8d; padding: 20px;">
+</footer>
+
+</body>
+</html>
